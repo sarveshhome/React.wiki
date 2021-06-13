@@ -1,0 +1,4 @@
+Welcome to the # React wiki!
+
+
+**React** (also known as React.js or ReactJS) is an open-source front-end JavaScript library[3] for building user interfaces or UI components.
